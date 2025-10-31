@@ -1,16 +1,69 @@
-# React + Vite
+# 🌳 React JSON Tree Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A powerful and interactive **JSON Tree Visualizer** built with **React**, **Vite**, **Tailwind CSS**, and **React Flow**.  
+It allows users to upload, view, and explore JSON data as a **beautiful hierarchical graph** — perfect for debugging and data visualization.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [react-json-tree.netlify.app](https://react-json-tree.netlify.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✅ Convert any JSON structure into an interactive **graph/tree**  
+✅ Nodes are automatically styled and colored:
 
-## Expanding the ESLint configuration
+- 🟦 **Objects** — Blue
+- 🟩 **Arrays** — Green
+- 🟨 **Primitives** — Yellow
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+✅ **Search bar** to find values using JSONPath (e.g., `$.user.address.city`)  
+✅ Auto-layout using **Dagre.js** for clear tree visualization  
+✅ Clean and responsive UI with **Tailwind CSS**  
+✅ Supports nested objects, arrays, and primitive values  
+✅ Deployed on **Netlify** for fast global access
+
+---
+
+## 🧠 Tech Stack
+
+| Technology       | Purpose                  |
+| ---------------- | ------------------------ |
+| **React (Vite)** | Frontend framework       |
+| **Tailwind CSS** | Styling                  |
+| **React Flow**   | Node-based visualization |
+| **Dagre**        | Graph layout management  |
+| **Netlify**      | Deployment               |
+
+---
+
+## 📦 Installation
+
+Follow these steps to run the project locally 👇
+
+# Clone the repository
+
+git clone https://github.com/your-username/react-json-tree-visualizer.git
+
+# Move into the project folder
+
+cd json-tree-visualizer
+
+# Install dependencies
+
+npm install
+
+# Start the development server
+
+npm run dev
+
+📸 Screenshots
+
+![Form Preview](./src/assets/Image.png)
+
+📬 Contact
+
+👤 Malladi Venkatesh
+📞 Phone: 7799472047
+📧 Email: venkym7799@gmail.com
+💼 LinkedIn: linkedin.com/in/venkatesh-malladi-7b0a16343
+💻 GitHub: github.com/venkym7
